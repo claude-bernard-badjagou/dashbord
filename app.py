@@ -475,7 +475,7 @@ tabs = st.tabs([
     "🏠 Vue Générale",
     "📦 Ventes & Produits",
     "👥 Clients & CRM",
-    "🚚 Logistique",
+    "🚚 Logistiques",
     "💳 Paiements",
     "📣 Marketing",
     "↩️ Retours & SAV",
